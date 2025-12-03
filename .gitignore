@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.swp
+*.log
+.DS_Store
+venv/
+.venv/
+.idea/
+.pytest_cache/
+*.pcapng
